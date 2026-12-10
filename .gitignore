@@ -46,4 +46,4 @@ app.*.map.json
 node_modules
 
 # env files (secrets - never commit)
-.env*
+config.bat

@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./packages/app/android/app/src/main/kotlin/com/example/app/public/fonts/fa-solid-700.ttf"],
+      "args": ["./packages/core/lib/src/localization/data/repositories/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
